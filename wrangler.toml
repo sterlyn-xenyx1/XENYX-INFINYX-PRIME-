@@ -1,0 +1,11 @@
+name = "xenyx-infinyx-prime"
+main = "worker.ts"
+compatibility_date = "2026-12-16"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[vars]
+SUPABASE_URL = "https://soufkkqduftaqgmbhlau.supabase.co"
